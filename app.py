@@ -5,7 +5,8 @@ from dotenv import load_dotenv
 
 # ── Config ──────────────────────────────────────────────────────────────────
 load_dotenv()
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
+# Works on Streamlit Cloud (st.secrets) AND locally (.env)
+GEMINI_API_KEY = st.secrets.get("GEMINI_API_KEY", os.getenv("GEMINI_API_KEY", ""))
 MODEL = "gemini-2.5-flash"
 API_URL = (
     f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}"
