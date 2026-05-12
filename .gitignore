@@ -1,0 +1,12 @@
+# Environment variables (API keys - DO NOT commit)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+
+# Streamlit
+.streamlit/secrets.toml
